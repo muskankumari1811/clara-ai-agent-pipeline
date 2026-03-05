@@ -1,0 +1,7 @@
+During onboarding the client confirmed their business hours are Monday to Friday from 8am to 5pm EST.
+
+Emergency sprinkler calls must be transferred directly to the dispatch phone tree.
+
+If a transfer fails after 60 seconds the dispatcher should be notified.
+
+Non emergency inspection requests can be collected after hours and scheduled during the next business day.
